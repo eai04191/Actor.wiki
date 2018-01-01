@@ -49,7 +49,7 @@ by [👤HAERUHAERU (HAERUHAERU)](https://github.com/HAERUHAERU)
 ![screenshot](https://i.imgur.com/L2oPczX.png)
 
 
-# [Project TheStone/Amethyst](https://github.com/laiglinne-ff/Project_TheStone/tree/master/Amethyst) [![GitHub stars](https://img.shields.io/github/stars/laiglinne-ff/Project_TheStone.svg?style=flat-square)](https://github.com/laiglinne-ff/Project_TheStone/stargazers)
+# [Samhain.FFXIV-Overlays/Fancy Detail Amethyst](https://github.com/laiglinne-ff/Samhain.FFXIV-Overlays/tree/master/%5B17.12%5D%20Fancy%20Detail%20Amethyst) [![GitHub stars](https://img.shields.io/github/stars/laiglinne-ff/Samhain.FFXIV-Overlays.svg?style=flat-square)](https://github.com/laiglinne-ff/Samhain.FFXIV-Overlays/stargazers)
 
 by [👤Laighlinne (laiglinne-ff)](https://github.com/laiglinne-ff)
 
@@ -58,6 +58,8 @@ by [👤Laighlinne (laiglinne-ff)](https://github.com/laiglinne-ff)
 | ✔️           | ⚠            | `http://amethyst.ffxiv.io/` |
 
 英語と韓国語以外の環境で言語ファイルが読み込まれないバグあるため設定が変更不能。
+
+暫定修正版: `https://eai04191.github.io/Samhain.FFXIV-Overlays/%5B17.12%5D%20Fancy%20Detail%20Amethyst/`
 
 ![screenshot](https://i.imgur.com/okd1wSL.png)
 
