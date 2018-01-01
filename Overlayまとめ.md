@@ -8,6 +8,7 @@ by [👤Canis Minor](https://github.com/canisminor1990)
 | ✔️           | ✔️            | `http://ffxiv.canisminor.cc` | 
 
 ![screenshot - full](https://i.imgur.com/9WdhdpE.png)
+![screenshot - details](https://i.imgur.com/q9BFF9c.png)
 ![screenshot - mini](https://i.imgur.com/NWkc1kJ.png)
 
 [バグ?](https://i.imgur.com/HuW2vaZ.png)
@@ -20,7 +21,7 @@ by [👤Rafael Pereira](https://github.com/bsides)
 | :----------: | :-----------: | --- |
 | ❌           | ✔️            | `https://horizoverlay.now.sh` | 
 
-![screenshot](https://raw.githubusercontent.com/bsides/horizoverlay/master/screenshots/config-allbyrole.jpg)
+![screenshot](https://i.imgur.com/Co7rdej.png)
 
 
 # [kagerou](https://github.com/hibiyasleep/kagerou)
