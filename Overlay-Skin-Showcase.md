@@ -16,7 +16,7 @@ by [👤Canis Minor (canisminor1990)](https://github.com/canisminor1990)
 
 [バグ?](https://i.imgur.com/HuW2vaZ.png)
 
-# [HORIZON OVERELAY](https://github.com/bsides/horizoverlay) [![GitHub stars](https://img.shields.io/github/stars/bsides/horizoverlay.svg?style=flat-square)](https://github.com/bsides/horizoverlay/stargazers)
+# [HORIZOVERLAY](https://github.com/bsides/horizoverlay) [![GitHub stars](https://img.shields.io/github/stars/bsides/horizoverlay.svg?style=flat-square)](https://github.com/bsides/horizoverlay/stargazers)
 
 by [👤Rafael Pereira (bsides)](https://github.com/bsides)
 
